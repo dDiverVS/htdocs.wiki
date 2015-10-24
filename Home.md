@@ -12,6 +12,8 @@ PASOS:
 
 +Aplicar algún filtro de javascript en algún lado para tranquilizar a PEPE  
 
+UNA VEZ LA FUNCIONALIDAD EN WINDOWS SEA CORRECTA, CREAR VERSIÓN DE LINUX modificando rutas.  
+
 
 OPCIONAL si hay tiempo:  
 
