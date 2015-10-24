@@ -2,7 +2,8 @@
 
 IP 92.58.122.225
 
-PASOS:
+PASOS:  
+
 +Cambiar directorios  
 
 +Mejorar interfaz a nivel de accesos y enlaces  
