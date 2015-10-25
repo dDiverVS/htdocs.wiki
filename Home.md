@@ -4,9 +4,10 @@ IP 92.58.122.225
 
 PASOS:  
 
-+Cambiar directorios  
 
 +Mejorar interfaz a nivel de accesos y enlaces  
+Queda reajustar...  
+
 
 +Aplicar conexión SSL  
 
