@@ -20,3 +20,5 @@ OPCIONAL si hay tiempo:
 
 +Interfaz para algún servidor  
 
+He visto el fichero donde se crean los usuarios y se indican su ruta y permisos
+
