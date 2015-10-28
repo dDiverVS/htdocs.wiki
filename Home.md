@@ -5,7 +5,8 @@ IP 92.58.122.225
 PASOS:  
 
 
-+Mejorar interfaz a nivel de accesos y enlaces  
++Colocar Iconos separados en Ficheros y Directorios
++Crear confirmaciones con javascript para borrar y cerrar sesion 
 Queda reajustar...  
 
 
